@@ -24,3 +24,13 @@ A guide to selected public work. Coursework and early prototypes are labeled so 
 ## Coursework collections
 
 Smaller exercises are kept in their original repositories. A few useful entry points are [Calculator Web API](https://github.com/KosmosDH/CalculatorWebAPI), [Time Middleware](https://github.com/KosmosDH/TimeMiddlewareWebAPI), and [Dependency Injection](https://github.com/KosmosDH/DependencyInjection).
+
+## One problem, three stacks
+
+These country-data projects share a theme, but they are separate implementations:
+
+| Repository | Stack |
+| --- | --- |
+| [country-api-java-spring](https://github.com/KosmosDH/country-api-java-spring) | Java, Spring Boot, MySQL |
+| [CountryWebAPI](https://github.com/KosmosDH/CountryWebAPI) | ASP.NET Core, SQL Server |
+| [CountriesAPI](https://github.com/KosmosDH/CountriesAPI) | ASP.NET Core, PostgreSQL |
